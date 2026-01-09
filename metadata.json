@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Witty WS",
+  "description": "تطبيق متكامل لطلب المنتجات والدفع عبر بريدي موب و CCP مع ميزة إرسال وصل الدفع مباشرة.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
